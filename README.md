@@ -54,6 +54,7 @@
 
 ## C++ 
 
+- [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) - Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 - [gameprogcpp/code](https://github.com/gameprogcpp/code) - Game Programming in C++ Code
 - [audacity/audacity](https://github.com/audacity/audacity) - Audio Editor
 - [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) - Carbon Language's main repository: documents, design, implementation, and related tools. (NOTE: Carbon Language is experimental; see README)
